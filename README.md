@@ -1,5 +1,10 @@
 # Marketplace Admin Panel — Demo
 
+## Live demo
+
+https://upwork-demo-w1333-m-senior-full-stack.vercel.app
+
+
 An admin panel for a private-chef marketplace built with Next.js (App Router), TypeScript, Tailwind and shadcn-style UI primitives.
 
 ## What it demonstrates
